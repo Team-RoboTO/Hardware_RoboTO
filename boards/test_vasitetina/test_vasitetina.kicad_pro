@@ -172,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -183,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -194,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -489,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "test_kayra.kicad_pro",
+    "filename": "test_vasitetina.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -517,8 +520,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -657,22 +660,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "test_kayra.kicad_sch",
-        "name": "test_kayra",
+        "filename": "test_vasitetina.kicad_sch",
+        "name": "test_vasitetina",
         "uuid": "5a5cce40-e651-4ed7-8f7a-b689a00e2c59"
       }
     ],
-    "used_designators": "Ut1,R1",
+    "used_designators": "R1",
     "variants": []
   },
   "sheets": [
     [
       "5a5cce40-e651-4ed7-8f7a-b689a00e2c59",
-      "test_kayra"
-    ],
-    [
-      "4c4f3903-ec4b-44ee-80c1-e6c5f485a3ba",
-      "test"
+      "test_vasitetina"
     ]
   ],
   "text_variables": {},
