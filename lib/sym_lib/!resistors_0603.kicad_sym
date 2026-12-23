@@ -2355,6 +2355,13 @@
 		(embedded_fonts no)
 	)
 	(symbol "R_3k3_THN_0.1%_25PPM_Test"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2472,14 +2479,14 @@
 			(pin passive line
 				(at 0 2.54 270)
 				(length 1.27)
-				(name ""
+				(name "~1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number ""
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2490,14 +2497,14 @@
 			(pin passive line
 				(at 0 -5.08 90)
 				(length 1.27)
-				(name ""
+				(name "~2"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number ""
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
