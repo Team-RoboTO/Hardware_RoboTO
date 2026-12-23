@@ -7,6 +7,10 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "Test_Project")
+		(date "23/12/26")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -89,13 +93,13 @@
 	)
 	(footprint "RoboTO_General:R_0603_HandSolder"
 		(layer "F.Cu")
-		(uuid "b9aef563-8006-49c2-ae8b-f207bb8b630d")
-		(at 149.175 92.255)
+		(uuid "4d01fe7c-97eb-471c-af4e-fd689cf2cf61")
+		(at 155 90.325 -90)
 		(tags "!resistor")
-		(property "Reference" "R1"
-			(at 0 -1.43 0)
+		(property "Reference" "R3"
+			(at 2.675 0 180)
 			(layer "F.SilkS")
-			(uuid "342e7a12-81fd-4a22-bdde-afbd4395dfa5")
+			(uuid "73199ade-37ee-4c87-b81c-fcb99eafb81f")
 			(effects
 				(font
 					(size 1 1)
@@ -103,10 +107,10 @@
 				)
 			)
 		)
-		(property "Value" "1.4"
-			(at 0 1.43 0)
+		(property "Value" "15k"
+			(at -2.325 0 180)
 			(layer "F.Fab")
-			(uuid "9d9c0cce-3576-4c0e-ab7e-dc48bb5e3e92")
+			(uuid "3053a116-c07d-4c4c-943a-882e5ba1b8ee")
 			(effects
 				(font
 					(size 1 1)
@@ -114,22 +118,22 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.it/datasheet/3/508/1/PYu-AR_51_RoHS_L_7.pdf"
-			(at 0 0 0)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2a4c5806-f7a5-49be-988a-258bb0992682")
+			(uuid "00946eae-999b-4ad0-a1d9-f418c5e4ed35")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "0603 1.4 1% thick film"
-			(at 0 0 0)
+		(property "Description" "0603 15k 1% thick film"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "62655aba-dcf2-4e47-a1a3-85d404c1ff4c")
+			(uuid "8d0f05f8-8ef9-45f1-9c09-333c4a94ba86")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -137,11 +141,11 @@
 			)
 		)
 		(property "Size" "0603"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "35695e66-78e1-4230-b637-92a4ba8642e5")
+			(uuid "2a180c02-f3cc-4a8d-b884-e7269dc18d17")
 			(effects
 				(font
 					(size 1 1)
@@ -150,11 +154,11 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "390f0974-971e-420f-b07f-15066ea50a08")
+			(uuid "e8b1edf8-e88b-4531-82f5-f0a73d890825")
 			(effects
 				(font
 					(size 1 1)
@@ -163,11 +167,11 @@
 			)
 		)
 		(property "Supplier" "Mouser"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a2d7cfdd-c3bd-4d03-91c4-bf28d1558061")
+			(uuid "64f68f5d-3171-464f-b9be-178a2a3acd5d")
 			(effects
 				(font
 					(size 1 1)
@@ -175,12 +179,12 @@
 				)
 			)
 		)
-		(property "SPN" "603-AR0603FR-071K4L "
-			(at 0 0 0)
+		(property "SPN" "603-RC0603FR-0715KL"
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8336fd1f-d72e-47b9-af98-5e5c0ead699f")
+			(uuid "1a8fb5e2-c400-470b-b77c-7847bf298774")
 			(effects
 				(font
 					(size 1 1)
@@ -189,11 +193,11 @@
 			)
 		)
 		(property "Status" "Done"
-			(at 0 0 0)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0296b56c-3dd3-44aa-9f2f-58d8f84b9a4a")
+			(uuid "53aa9878-9ae6-43eb-afda-5bf6b61fa267")
 			(effects
 				(font
 					(size 1 1)
@@ -202,7 +206,7 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/508de0e6-fc14-4b80-aabc-1dacf81ee482")
+		(path "/b0746b58-cd66-404d-b50e-43a722fe5d3e")
 		(sheetname "/")
 		(sheetfile "test_vasitetina.kicad_sch")
 		(units
@@ -214,16 +218,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.254724 -0.5225)
-			(end 0.254724 -0.5225)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "c6a92bc2-9cc8-4d74-b6c3-1d46dd6a1b9f")
-		)
-		(fp_line
 			(start -0.254724 0.5225)
 			(end 0.254724 0.5225)
 			(stroke
@@ -231,7 +225,17 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "cbc27957-73cb-4ac2-86c9-d6094d14e49e")
+			(uuid "2eafe051-d27d-4d45-8d11-bb3db4657454")
+		)
+		(fp_line
+			(start -0.254724 -0.5225)
+			(end 0.254724 -0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "027593e0-5db2-4056-8a81-8664c44e8e6b")
 		)
 		(fp_rect
 			(start -1.65 -0.73)
@@ -242,7 +246,7 @@
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "5ad2f65d-03c2-4ad5-b45e-6e76945cc5f6")
+			(uuid "0180efd6-34d5-42f5-b564-8a4f35a5ff15")
 		)
 		(fp_rect
 			(start -0.8 -0.4125)
@@ -253,12 +257,12 @@
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "1e92f67a-e44b-4287-bf46-b1035b5585b4")
+			(uuid "6f5c94df-f177-480a-b5e1-8e0df0bc7d51")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
-			(uuid "5a9965ed-e5d1-4b64-a3b8-e2bcb44cb855")
+			(uuid "4ac81b08-043d-4a08-8742-09c306004aba")
 			(effects
 				(font
 					(size 0.4 0.4)
@@ -267,22 +271,22 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.9125 0)
+			(at -0.9125 0 270)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(R1-Pad1)")
+			(net "Net-(R1-Pad1)")
 			(pintype "passive")
-			(uuid "8d067c43-587a-4dda-b251-a428c139f425")
+			(uuid "f900c2da-e351-4176-9cbc-3517a6d65637")
 		)
 		(pad "2" smd roundrect
-			(at 0.9125 0)
+			(at 0.9125 0 270)
 			(size 0.975 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(R1-Pad2)")
+			(net "Net-(R1-Pad2)")
 			(pintype "passive")
-			(uuid "834b80a1-f408-443e-a4e2-d144c60161ee")
+			(uuid "d6d81caa-adc0-46f4-9b6f-3950c11476fa")
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
@@ -296,6 +300,485 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "RoboTO_General:R_0603_HandSolder"
+		(layer "F.Cu")
+		(uuid "6eb8aac6-77e2-4e6b-b4ea-8e2b0c4f6063")
+		(at 149.5 90.5 -90)
+		(tags "!resistor")
+		(property "Reference" "R1"
+			(at 2.5 0 180)
+			(layer "F.SilkS")
+			(uuid "d9f295c6-8720-4ed7-a2f3-a48cf0958237")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at -2.5 0 180)
+			(layer "F.Fab")
+			(uuid "4cc48830-1dbe-4243-b8b9-665b1044bc4c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4fe5446b-c0cb-4f34-b339-8fe89696091b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0603 1k 1% thick film"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5f923b5-97e8-423d-a89e-32d14a9a37ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Size" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1246f3b5-2b63-421b-a466-9316468480bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "347687e9-d150-40ff-b09f-c326c3119c7c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier" "Mouser"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b75d6555-c136-4cb8-ac13-d203300ceb98")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "SPN" "RT0603FRE101KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14cac085-9a1d-4789-bc33-d129c6397119")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Done"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bef6b028-c6c6-4587-a6be-34809711b6e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/0cee9bf9-9af3-463f-830d-814a2825dac0")
+		(sheetname "/")
+		(sheetfile "test_vasitetina.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.254724 0.5225)
+			(end 0.254724 0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7b7b1d82-b302-4e4b-a5ea-45a312e12df9")
+		)
+		(fp_line
+			(start -0.254724 -0.5225)
+			(end 0.254724 -0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "eb03373b-d1de-4786-a795-8221169453f7")
+		)
+		(fp_rect
+			(start -1.65 -0.73)
+			(end 1.65 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "ef9fe495-0a42-473a-adc5-5f7c2edc3513")
+		)
+		(fp_rect
+			(start -0.8 -0.4125)
+			(end 0.8 0.4125)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "4f891d73-2cc3-4875-adbd-fa236c83c7bb")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "89831b6b-969a-4916-92ec-e84682d657e8")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.9125 0 270)
+			(size 0.975 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(R1-Pad1)")
+			(pintype "passive")
+			(uuid "bf7446ab-eb4a-44ee-942a-cd7ff0a885ea")
+		)
+		(pad "2" smd roundrect
+			(at 0.9125 0 270)
+			(size 0.975 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(R1-Pad2)")
+			(pintype "passive")
+			(uuid "066d4684-a92e-44d1-96a2-f8d99f16e545")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "RoboTO_General:R_0603_HandSolder"
+		(layer "F.Cu")
+		(uuid "f895d404-5669-4cd2-ad9b-3a07461afe52")
+		(at 152 90.325 -90)
+		(tags "!resistor")
+		(property "Reference" "R2"
+			(at 2.675 0 180)
+			(layer "F.SilkS")
+			(uuid "7a901e3c-78b2-4bcb-8d49-313374c12e02")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "22k"
+			(at -2.325 0 180)
+			(layer "F.Fab")
+			(uuid "5744000b-19f3-4b79-bd0d-be563d6d2a94")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96052a75-a6b9-405e-985e-5f5cc0a9f854")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0603 22k 1% thick film"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7cd0e90-9809-41fa-8108-22bd2e0a2e8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Size" "0603"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f76ec5d-90c4-4c1c-aca9-d57d186729ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cd5d7f7-ff13-4e7f-ac3b-bf12929343d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier" "Mouser"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6938a40b-4061-41c9-b3a4-999a9deba9c2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "SPN" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66ad957f-8aed-4f23-9b03-a59840fe4274")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Status" "Doing"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "857341e0-ec38-4a6e-a51e-428a80aa7508")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(path "/4dd8ea5b-e4bf-42a5-adba-1f424b2ca6ef")
+		(sheetname "/")
+		(sheetfile "test_vasitetina.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.254724 0.5225)
+			(end 0.254724 0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "67e5c8d7-8fab-49a3-89fc-6ed435a1a2bb")
+		)
+		(fp_line
+			(start -0.254724 -0.5225)
+			(end 0.254724 -0.5225)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8e1cfd13-c5f2-4b52-b1dc-56c7cf4ce14a")
+		)
+		(fp_rect
+			(start -1.65 -0.73)
+			(end 1.65 0.73)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "79b6458e-ba64-4afd-a848-c458ba659eb6")
+		)
+		(fp_rect
+			(start -0.8 -0.4125)
+			(end 0.8 0.4125)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "524aaf29-1cd7-4850-9132-192a89a5f891")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "a0d919b7-e557-41d5-aa2d-fbd4757fb423")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.9125 0 270)
+			(size 0.975 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(R1-Pad1)")
+			(pintype "passive")
+			(uuid "9c1eed9f-fb28-436c-97b0-9de4ae273950")
+		)
+		(pad "2" smd roundrect
+			(at 0.9125 0 270)
+			(size 0.975 0.95)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(R1-Pad2)")
+			(pintype "passive")
+			(uuid "7a8e4a91-026f-497d-a6a8-378d1b071fda")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(gr_rect
+		(start 148 87)
+		(end 156.5 94)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "a1ac73b6-9c86-4379-96fc-c27411c1105c")
+	)
+	(segment
+		(start 152 89.4125)
+		(end 155 89.4125)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(R1-Pad1)")
+		(uuid "0c1e33cb-f8fd-4b02-95c2-abaa6f5d8401")
+	)
+	(segment
+		(start 151.825 89.5875)
+		(end 152 89.4125)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(R1-Pad1)")
+		(uuid "3ae48b6c-376c-48ef-b08a-acd5b0452bff")
+	)
+	(segment
+		(start 149.5 89.5875)
+		(end 151.825 89.5875)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(R1-Pad1)")
+		(uuid "7c06fd12-4f8c-4383-a55e-8d0e744524b9")
+	)
+	(segment
+		(start 152 91.2375)
+		(end 155 91.2375)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(R1-Pad2)")
+		(uuid "2404a293-c6aa-4dac-acb0-eb2c1895c52a")
+	)
+	(segment
+		(start 149.5 91.4125)
+		(end 151.825 91.4125)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(R1-Pad2)")
+		(uuid "903b5f69-ad09-4b8d-b97b-2c480d757723")
+	)
+	(segment
+		(start 151.825 91.4125)
+		(end 152 91.2375)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(R1-Pad2)")
+		(uuid "de05e602-c42a-4fb8-9cde-7a2d914c949a")
 	)
 	(embedded_fonts no)
 )
