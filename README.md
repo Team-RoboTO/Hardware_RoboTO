@@ -216,6 +216,8 @@ Same idea: you create it on your board's branch, then move it to `main`.
 > Don't change the pads of a footprint someone may be using. Add a new footprint with a different name.
 
 ### Open a pull request
+> [!NOTE]
+> Pull requests are used just to push to `main` your project changes, any library change should be pushed to `main` diretcly without opening a PR
 
 1. [Save the project files](#save-the-project-files) so everything is committed.
 2. Run **ERC** on the schematic and **DRC** on the PCB. Fix the errors or explain them.
